@@ -1,0 +1,33 @@
+﻿# Maven & Java build outputs
+target/
+*.class
+*.jar
+*.war
+*.ear
+dependency-reduced-pom.xml
+
+# Test & JVM artifacts
+.jqwik-database
+*.log
+hs_err_pid*
+replay_pid*
+*.dump
+*.dumpstream
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+.factorypath
+
+# OS & local environment files
+.DS_Store
+Thumbs.db
+desktop.ini
+.env
+.env.*
