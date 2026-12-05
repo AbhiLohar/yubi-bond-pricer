@@ -2,8 +2,8 @@
 
 - **Candidate Name**: Abhishek Lohar
 - **Institution & Roll Identifier**: VIT-AP University | 23BCE7356
-- **GitHub Repository Link**: [FILL_REPO_URL]
-- **Target Commit Hash**: [FILL_BEFORE_SUBMISSION]
+- **GitHub Repository Link**: https://github.com/AbhiLohar/yubi-bond-pricer
+- **Target Commit Hash**: 4fadbbf2a39543e2f6a73c087ad1126981629e13
 
 ## 1. Problem Definition
 Institutional debt marketplaces require bond valuation systems that are simultaneously exact to accounting tolerances and fast enough for real-time portfolio risk and primary-issuance book building. Naive `double` pricers suffer ULP drift and penny-rounding leakage across long schedules, while pure arbitrary-precision loops miss latency SLAs at 100,000+ instruments. Similarly, naive Newton-Raphson YTM solvers diverge on negative yields, ultra-short maturities, or distressed yields above 150%.
